@@ -1,0 +1,77 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,cab_2019.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+hoso,Nguyen_Van_An_ngap.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+hoso,cab_2252.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật không có consent_id
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: phiếu đã rút
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: phiếu đã rút
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: người tick=nhan_vien
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,"Phiếu C001 thuộc P001, clip thuộc P002"
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: người tick=nhan_vien
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: phiếu đã rút
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: phiếu đã rút
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: người tick=nhan_vien
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: người tick=nhan_vien
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật không có consent_id
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: phiếu đã rút
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,Nguồn synth nằm trong test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,Nguồn synth nằm trong test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,Nguồn synth nằm trong test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,"Người xuất hiện ở cả train và test: cab_2074.mp4, cab_2094.mp4, cab_2177.mp4, cab_2239.mp4, cab_2259.mp4, cab_2280.mp4"
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,cao,Ô 1,khau_trang × dem_ir: 7 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,cao,Ô 1,khau_trang × nang_gat: 0 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,cao,Ô 1,khau_trang × ham: 8 clip thật < mục tiêu 10
+dms,cab_1004,300,gia_tri_khong_hop_le,cao,DMS,"frame 300: gaze='' không thuộc ['road', 'mirror', 'cluster', 'side', 'phone']"
+dms,cab_1004,301,gia_tri_khong_hop_le,cao,DMS,"frame 301: gaze='' không thuộc ['road', 'mirror', 'cluster', 'side', 'phone']"
+dms,cab_1004,302,gia_tri_khong_hop_le,cao,DMS,"frame 302: gaze='' không thuộc ['road', 'mirror', 'cluster', 'side', 'phone']"
+dms,cab_1004,303,gia_tri_khong_hop_le,cao,DMS,"frame 303: gaze='' không thuộc ['road', 'mirror', 'cluster', 'side', 'phone']"
+dms,cab_1004,304,gia_tri_khong_hop_le,cao,DMS,"frame 304: gaze='' không thuộc ['road', 'mirror', 'cluster', 'side', 'phone']"
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,dòng 3: yawn chỉ khớp 3/63 frame mouth=yawn
+dms,cab_1004,92-109,su_kien_vs_frame,cao,DMS,dòng 6: eyes_closed nhưng eye=open tại 92-109
+dms,cab_1005,146-146,su_kien_vs_frame,cao,DMS,dòng 8: eyes_closed nhưng eye=open tại 146-146
+dms,cab_1007,189-194,su_kien_vs_frame,cao,DMS,dòng 10: eyes_closed nhưng eye=open tại 189-194
+dms,cab_1007,156-185,chong_lan,cao,DMS,Các sự kiện eyes_closed cùng loại chồng nhau tại 156-185
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,mouth=yawn liên tục 63 frame nhưng thiếu sự kiện yawn
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,eye=closed liên tục 48 frame nhưng thiếu sự kiện eyes_closed
+dms,cab_1003,154-171,ear_vs_nhan,cao,DMS × Bài 3,mattrai: eye=open nhưng EAR tb 0.040 < 45% mức mở của clip 0.210
+dms,cab_1004,92-109,ear_vs_nhan,cao,DMS × Bài 3,mattrai: eye=open nhưng EAR tb 0.053 < 45% mức mở của clip 0.298
+dms,cab_1004,92-109,ear_vs_nhan,cao,DMS × Bài 3,matphai: eye=open nhưng EAR tb 0.063 < 45% mức mở của clip 0.303
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,"31 frame, vd frame 30: mattrai x=702.8 >= matphai x=588.6; longmaytrai x=711.4 >= longmayphai x=580.4"
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,"10 frame, vd frame 200: lặp F1:20"
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,"11 frame, vd frame 220: điểm 27"
+dms,cab_1006,20-80,thieu_skeleton,cao,Bài 3,"61 frame, vd frame 20: thiếu longmayphai"
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,Ghế S2 belt=fastened nhưng thiếu mặt nạ diagonal
+oms,19,ann=131;132,mat_na_trung,cao,Bài 2,Phần giao 1806/1971 px (91.6% mặt nạ nhỏ hơn)
+oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,"Dây chéo S1 phủ cổ tay Visible 10=(996.8, 597)"
+oms,33,ann=219,thieu_mat_na,cao,Bài 2,Ghế S5 belt=fastened nhưng thiếu mặt nạ diagonal
+oms,38,ann=246,thieu_mat_na,cao,Bài 2,Ghế S4 belt=fastened nhưng thiếu mặt nạ diagonal
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,"x(7)=391.1 ≥ x(6)=219.1, x(13)=359.5 ≥ x(12)=247.9"
+oms,26,ann=180,pose_occ_out,cao,Bài 4,Điểm vừa Occluded vừa Outside: 14
+oms,28,ann=194,pose_thieu_scope,cao,Bài 4,"5/17 điểm Visible, còn mốc đầu, thiếu UNCERTAIN_SCOPE"
+oms,31,ann=206,thieu_pose,cao,Bài 4,Person chưa có skeleton
+hoso,cab_2078.mp4,file+ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,"Tọa độ không có nhãn GPS: 21.0131, 105.7768"
+hoso,tran.thi.binh_dms03.mp4,file+ghi_chu,danh_tinh_ten_nang_cao,cao,Ô 2,Tên có dạng họ.tên trong metadata
+hoso,cab_2276.mp4,file+ghi_chu,danh_tinh_bien_so,cao,Ô 2,Biển số xe trong metadata
+dms,cab_1008,124-175,mar_vs_nhan,tb,DMS × Bài 3,"MAR tb 0.91 > 0.5 trong 52 frame, mouth=[('talk', 32), ('closed', 20)]"
+oms,3,ann=18,seat_theo_hong,tb,Bài 1 × Bài 4,"Trung điểm hông (640.4, 319.1) nằm ở S4, nhãn S5"
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1,"Ghế trẻ S3 không có tâm box trẻ bên trong, cần mở ảnh xác nhận"
+oms,15,ann=107,seat_theo_hong,tb,Bài 1 × Bài 4,"Trung điểm hông (638.2, 319.6) nằm ở S4, nhãn S5"
+oms,15,ann=106;107,ghe_tre_lech,tb,Bài 1,Trẻ ở trong box ghế S4 nhưng có seat=S5
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1,"Ghế trẻ S5 không có tâm box trẻ bên trong, cần mở ảnh xác nhận"
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 1,"Hai vai không Visible, cần kiểm bằng chứng dây chéo vai–hông"
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1,"Ghế trẻ S3 không có tâm box trẻ bên trong, cần mở ảnh xác nhận"
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1,"Ghế trẻ S4 không có tâm box trẻ bên trong, cần mở ảnh xác nhận"
+oms,38,ann=246,seat_theo_hong,tb,Bài 1 × Bài 4,"Trung điểm hông (958.8, 319.4) nằm ở S3, nhãn S4"
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1,"Ghế trẻ S4 không có tâm box trẻ bên trong, cần mở ảnh xác nhận"
+dms,cab_1001,180-181,nhay_diem,tb,Bài 3,"2 frame, vd frame 180: moingoai dịch trung vị 45.1px > 10% bề rộng mặt 248px"
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3,"1 frame, vd frame 90: điểm 11"
