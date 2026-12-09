@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,"Day 16, coverage.csv đếm cảnh riêng thay cho số ảnh và cho kết quả 6/12 lượt cảnh mục tiêu.",Bổ sung một ô chỉ tiêu cho cảnh model bỏ sót và ghi nguồn thu thập phù hợp.
+Synthetic & domain gap,Day 17–18,2,"Day 18, thử nghiệm mix_100_mosaic đạt AP50 55,5 trên 24 ảnh thật so với 43,6 của real_only.",Chọn thêm một tập ảnh thật độc lập để kiểm lại lợi ích của dữ liệu mô phỏng và mosaic.
+Pipeline & active learning,Day 19,2,"Day 19, kết quả round2 đạt mAP50 0,819 so với 0,735 của baseline trên cùng 30 ảnh test.",Lập lượt đối chứng chọn ngẫu nhiên cùng 15 ảnh để so tác động của cách chọn theo độ bất định.
+Road elements & SVM,Day 20,2,"Day 20, báo cáo phiên C024-SELF-01 ghi 103 nhãn QC và phát hiện biên drivable thu quá nhanh ở clip_11 f43–44.",Mở lại clip_11 f42–45 và ghi bằng chứng để phân biệt biên thật với track nhảy.
+Gán nhãn DMS & OMS,Day 21–22,3,Day 21 có báo cáo QC của nhóm sau gộp và Day 22 có bằng chứng bổ sung trẻ ở wa13 và kiểm pose chồng nhãn.,"Mở lại wa13 và giải thích khi nào dùng child, can_review và từng trạng thái điểm pose."
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Day 23, hồ sơ phần C có kết quả chạy TODO-6/7 và bằng chứng đối chiếu đủ 12/12 cờ OMS mức cao của CAB-B01.","Tự giải thích ảnh 33 và 38, rồi đối chiếu thêm quy tắc phiếu đồng ý với A trước Day 24."
