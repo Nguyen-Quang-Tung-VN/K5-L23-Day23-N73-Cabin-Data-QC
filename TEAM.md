@@ -12,7 +12,7 @@
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
-| Setup và tích hợp script | Trần Như Thái | `src/kiem_cabin.py`, chạy CAB-L01 và CAB-B01 |
+| Setup và tích hợp script | Trần Như Thái, Nguyễn Quang Tùng, Đỗ Quốc Học | `src/kiem_cabin.py`, chạy CAB-L01 và CAB-B01 |
 | Đối chiếu cờ DMS, OMS và hồ sơ | Trần Như Thái, Nguyễn Quang Tùng, Đỗ Quốc Học | `ket-qua/issue_list.csv` và ảnh OMS trong `ket-qua/issue/` |
 | Tổng hợp Ô 4 và quyết định lô | Nguyễn Quang Tùng; Trần Như Thái rà soát | `report/team/group_report.md` |
 | Soát fork và hồ sơ nộp | Trần Như Thái | `TEAM.md`, ba báo cáo cá nhân, report và issue list |
