@@ -6,9 +6,9 @@
 
 | MSSV | Họ và tên | Phần việc | Người kiểm chéo |
 | --- | --- | --- | --- |
-| 2A202603184 | Trần Như Thái | Viết TODO-1, 2, 3 (phiếu đồng ý, chia tập/ma trận, sự kiện DMS), điểm cộng danh tính nâng cao | Tạo fork, tích hợp code, chạy lô chấm, điền TEAM.md và chốt nộp | Đỗ Quốc Học |
-| 2A202603080 | Nguyễn Quang Tùng | Viết TODO-4, 5 (EAR, 50 điểm mặt Bài 3), điểm cộng MAR/kịch bản và vị trí Bài 3 | Viết prompt_ai.md, tổng hợp Ô 4 và quyết định lô | Trần Như Thái |
-| 2A202603175 | Đỗ Quốc Học | Viết TODO-6, 7 (mặt nạ dây, pose 17 điểm), điểm cộng OMS nâng cao | Kiểm tra toàn bộ cờ OMS cao, cung cấp ảnh chứng minh | Nguyễn Quang Tùng |
+| 2A202603184 | Trần Như Thái | Viết TODO-1, 2, 3 (phiếu đồng ý, chia tập/ma trận, sự kiện DMS), điểm cộng danh tính nâng cao| Đỗ Quốc Học |
+| 2A202603080 | Nguyễn Quang Tùng | Viết TODO-4, 5 (EAR, 50 điểm mặt Bài 3), điểm cộng MAR/kịch bản và vị trí  | Trần Như Thái |
+| 2A202603175 | Đỗ Quốc Học | Viết TODO-6, 7 (mặt nạ dây, pose 17 điểm), điểm cộng OMS nâng cao | Nguyễn Quang Tùng |
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
